@@ -1,0 +1,13 @@
+{
+  "transactions": [
+    {
+      "type": "Expense",
+      "amount": 100.0,
+      "category": "Food",
+      "date": "2025-10-05",
+      "description": "appel",
+      "timestamp": "2025-10-05T23:01:37.326894"
+    }
+  ],
+  "budgets": {}
+}
